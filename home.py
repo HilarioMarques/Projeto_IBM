@@ -29,3 +29,17 @@ with st.container(border=True):
     st.write("### Rotina na empresa")
 
     #a fazer
+
+with st.container(border=True):
+    st.write("### Experiência profissional")
+
+    #a fazer
+
+with st.container(border=True):
+    st.write("### Incentivos métricas")
+
+    #a fazer
+
+botao_previsao = st.button("Prever atrito")
+if botao_previsao:
+    pass
