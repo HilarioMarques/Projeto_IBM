@@ -20,3 +20,12 @@ modelo = carregar_modelo()
 
 st.title("Previsão de atrito")
 
+with st.container(border=True):
+    st.write("### Informações pessoais")
+
+    #a fazer
+
+with st.container(border=True):
+    st.write("### Rotina na empresa")
+
+    #a fazer
