@@ -52,9 +52,12 @@ satisfacao_colegas = sorted(df["RelationshipSatisfaction"].unique())
 satisfacao_ambiente = sorted(df["EnvironmentSatisfaction"].unique())
 vida_trabalho = sorted(df["WorkLifeBalance"].unique())
 opcao_acoes = sorted(df["StockOptionLevel"].unique())
-envolvimento = sorted(df["JobSatisfaction"].unique())
+envolvimento_trabalho = sorted(df["JobInvolvement"].unique())
 
 
+colunas_slider = {
+    
+}
 
 
 
