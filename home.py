@@ -43,7 +43,19 @@ niveis_vida_trabalho_texto = {
 generos = sorted(df["Gender"].unique())
 niveis_educacionais = sorted(df["Education"].unique())
 area_formacao = sorted(df["EducationField"].unique())
-departamentos = sorted(df["EducationField"].unique())
+departamentos = sorted(df["Department"].unique())
+viagem_negocios = sorted(df["BusinessTravel"].unique())
+hora_extra = sorted(df["OverTime"].unique())
+area_formacao = sorted(df["EducationField"].unique())
+satisfacao_trabalho = sorted(df["JobSatisfaction"].unique())
+satisfacao_colegas = sorted(df["RelationshipSatisfaction"].unique())
+satisfacao_ambiente = sorted(df["EnvironmentSatisfaction"].unique())
+vida_trabalho = sorted(df["WorkLifeBalance"].unique())
+opcao_acoes = sorted(df["StockOptionLevel"].unique())
+envolvimento = sorted(df["JobSatisfaction"].unique())
+
+
+
 
 
 
