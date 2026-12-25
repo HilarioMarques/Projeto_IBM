@@ -18,6 +18,17 @@ def carregar_modelo():
 df = carregar_dados()
 modelo = carregar_modelo()
 
+niveis_educacionais_texto = {
+    1: "Bellow"
+}
+
+
+
+
+
+
+
+
 st.title("Previsão de atrito")
 
 with st.container(border=True):
