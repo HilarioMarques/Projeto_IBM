@@ -19,9 +19,31 @@ df = carregar_dados()
 modelo = carregar_modelo()
 
 niveis_educacionais_texto = {
-    1: "Bellow"
+    1: "Bellow College",
+    2: "College",
+    3: "Bachelor",
+    4: "Master",
+    5: "PhD",
 }
 
+niveis_satisfacao_texto = {
+    1: "Low",
+    2: "Medium",
+    3: "High",
+    4: "Very High"
+}
+
+niveis_vida_trabalho_texto = {
+    1: "Bad",
+    2: "Good",
+    3: "Better",
+    4: "Best",
+}
+
+generos = sorted(df["Gender"].unique())
+niveis_educacionais = sorted(df["Education"].unique())
+area_formacao = sorted(df["EducationField"].unique())
+departamentos = sorted(df["EducationField"].unique())
 
 
 
