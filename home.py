@@ -74,9 +74,11 @@ colunas_slider_min_max = {
 }
 
 colunas_ignoradas = (
+    "Age",
     "HourlyRate",
     "MonthlyRate",
     "PerformanceRating",
+    "DailyRate"
 )
 
 mediana_colunas_ignoradas = {
@@ -210,7 +212,36 @@ with st.container(border=True):
 
 
 entrada_modelo = {
-    "Age": mediana_colunas_ignoradas[]
+    "Age": mediana_colunas_ignoradas["Age"],
+    "BusinessTravel": widget_viagem_negocios,
+    "DailyRate": mediana_colunas_ignoradas["DailyRate"],
+    "Department": widget_departamento,
+    "DistanceFromHome": widget_distancia_casa,
+    "Education": widget_nivel_educacional,
+    "EducationField": widget_area_formacao,
+    "EnvironmentSatisfaction": widget_satisfacao_ambiente,
+    "Gender": widget_genero,
+    "HourlyRate": mediana_colunas_ignoradas["HourlyRate"],
+    "JobInvolvement": widget_envolvimento_trabalho,
+    "JobLevel": mediana_colunas_ignoradas["JobLevel"],
+    "JobRole": widget_cargo,
+    "JobSatisfaction": widget_satisfacao_trabalho,
+    "MaritalStatus": "Single",
+    "MonthlyIncome": widget_salario_mensal,
+    "MonthlyRate": mediana_colunas_ignoradas["MonthlyRate"],
+    "NumCompaniesWorked": widget_empresas_trabalhadas,
+    "PerformanceRating": mediana_colunas_ignoradas["PerformanceRating"],
+    "OverTime": widget_horas_extras,
+    "PercentSalaryHike": widget_aumento_salarial,
+    "RelationshipSatisfaction": widget_colegas,
+    "StockOptionLevel": widget_opcao_acoes,
+    "TotalWorkingYears": widget_anos_trabalhados,
+    "TrainingTimesLastYear": widget_treinamentos_ultimo_ano,
+    "WorkLifeBalance": widget_balanco_vida_trabalho,
+    "YearsAtCompany": widget_anos_empresa,
+    "YearsInCurrentRole": widget_anos_cargo_atual,
+    "YearsSinceLastPromotion": widget_anos_ultima_promocao,
+    "YearsWithCurrManager": widget_anos_mesmo_gerente
 }
 
 df_entrada_modelo = pd.DataFrame([entrada_modelo])
