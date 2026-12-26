@@ -96,7 +96,7 @@ with st.container(border=True):
         format_func= lambda numero: niveis_educacionais_texto[numero]
     )
 
-    widget_area_formacao = st.selectbox("Área de formação")    
+    widget_area_formacao = st.selectbox("Área de formação", area_formacao)    
 
     widget_distancia_casa = st.slider(
         "Distância de casa", **colunas_slider_min_max["DistanceFromHome"]
@@ -106,7 +106,19 @@ with st.container(border=True):
 with st.container(border=True):
     st.write("### Rotina na empresa")
 
-    #a fazer
+    widget_departamento = st.selectbox(
+        "Departamento", departamentos
+    )
+
+    widget_viagem_negocios = st.selectbox(
+        "Viagem negócios", viagem_negocios
+    )
+
+    widget_cargo = st.selectbox(
+        "Cargo", sorted(df[df["Department"] == widget_departamento]["JobRole"])
+    )
+
+
 
 with st.container(border=True):
     st.write("### Experiência profissional")
