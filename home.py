@@ -106,21 +106,25 @@ with st.container(border=True):
 with st.container(border=True):
     st.write("### Rotina na empresa")
 
-    coluna_esquerda, coluna
+    coluna_esquerda, coluna_direita = st.columns(2)
 
-    widget_departamento = st.selectbox(
-        "Departamento", departamentos
-    )
+    with coluna_esquerda:
 
-    widget_viagem_negocios = st.selectbox(
-        "Viagem negócios", viagem_negocios
-    )
+        widget_departamento = st.selectbox(
+            "Departamento", departamentos
+        )
 
-    widget_cargo = st.selectbox(
-        "Cargo", sorted(df[df["Department"] == widget_departamento]["JobRole"].unique())
-    )
+        widget_viagem_negocios = st.selectbox(
+            "Viagem negócios", viagem_negocios
+        )
 
-    widget_horas_extras = st.radio("Horas Extras", hora_extra)
+    with coluna_direita:
+
+        widget_cargo = st.selectbox(
+            "Cargo", sorted(df[df["Department"] == widget_departamento]["JobRole"].unique())
+        )
+
+        widget_horas_extras = st.radio("Horas Extras", hora_extra)
 
     widget_salario_mensal = st.slider(
         "Salário Mensal", **colunas_slider_min_max["MonthlyIncome"]
@@ -130,7 +134,10 @@ with st.container(border=True):
 with st.container(border=True):
     st.write("### Experiência profissional")
 
-    #a fazer
+    coluna_esquerda, coluna_direita, st.columns(2)
+
+    with coluna_esquerda:
+        
 
 with st.container(border=True):
     st.write("### Incentivos métricas")
