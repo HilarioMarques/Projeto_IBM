@@ -92,8 +92,11 @@ with st.container(border=True):
     widget_genero = st.radio("Gênero", generos)
 
     widget_nivel_educacional = st.selectbox(
-        
+        "Nível Educacional", niveis_educacionais,
+        format_func= lambda numero: niveis_educacionais_texto[numero]
     )
+
+    widget_area_formacao = st.selectbox("Área de formação")    
 
     widget_distancia_casa = st.slider(
         "Distância de casa", **colunas_slider_min_max["DistanceFromHome"]
