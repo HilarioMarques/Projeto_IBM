@@ -168,7 +168,32 @@ with st.container(border=True):
 with st.container(border=True):
     st.write("### Incentivos métricas")
 
-    #a fazer
+    coluna_esquerda, coluna_direita = st.columns(2)
+
+    with coluna_esquerda:
+
+        widget_satisfacao_trabalho = st.selectbox(
+            "Satisfação trabalho", satisfacao_trabalho,
+            format_func=lambda numero: niveis_satisfacao_texto[numero]
+        )
+
+        widget_colegas = st.selectbox(
+            "Satisfação colegas", satisfacao_colegas,
+            format_func=lambda numero: niveis_vida_trabalho_texto[numero]
+        )
+
+    with coluna_direita:
+
+        widget_satisfacao_ambiente = st.selectbox(
+            "Satisfação com o ambiente", satisfacao_ambiente,
+            format_func=lambda numero: niveis_satisfacao_texto[numero]
+        )
+
+        widget_balanco_vida_trabalho = st.selectbox(
+            "Balanço vida trabalho", niveis_vida_trabalho_texto,
+            format_func=lambda numero: niveis_vida_trabalho_texto[numero]
+        )
+
 
 botao_previsao = st.button("Prever atrito")
 if botao_previsao:
