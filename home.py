@@ -202,7 +202,7 @@ with st.container(border=True):
             format_func=lambda numero: niveis_vida_trabalho_texto[numero]
         )
 
-        widget_envolvimento_trabalho = st.radio("Opção de ações", opcao_acoes)
+        widget_opcao_acoes = st.radio("Opção de ações", opcao_acoes)
 
     widget_aumento_salarial = st.slider(
         "Aumento salarial (%)", **colunas_slider_min_max["PercentSalaryHike"]
@@ -236,7 +236,7 @@ entrada_modelo = {
     "OverTime": widget_horas_extras,
     "PercentSalaryHike": widget_aumento_salarial,
     "RelationshipSatisfaction": widget_colegas,
-    "StockOptionLevel": widget_envolvimento_trabalho,
+    "StockOptionLevel": widget_opcao_acoes,
     "TotalWorkingYears": widget_anos_trabalhados,
     "TrainingTimesLastYear": widget_treinamentos_ultimo_ano,
     "WorkLifeBalance": widget_balanco_vida_trabalho,
@@ -255,13 +255,13 @@ if botao_previsao:
     previsao = modelo.predict(df_entrada_modelo)[0]
     probabilidade_atrito = modelo.predict_proba(df_entrada_modelo)[0][1]
 
-    cor = ":red" if previsao == 1 else ":gree"
+    cor = ":red" if previsao == 1 else ":green"
 
     texto_probabilidade = (
         f"### Probabilidade de atrito: {cor}[{probabilidade_atrito:.2f}]"
     )
 
-    texto_atrito = f"### Atrito: {cor}[{"sim" if previsao == 1 else "Não"}]"
+    texto_atrito = f"### Atrito: {cor}[{'sim' if previsao == 1 else 'Não'}]"
 
     st.markdown(texto_atrito)
     st.markdown(texto_probabilidade)
