@@ -78,7 +78,9 @@ colunas_ignoradas = (
     "HourlyRate",
     "MonthlyRate",
     "PerformanceRating",
-    "DailyRate"
+    "DailyRate",
+    "JobLevel",
+
 )
 
 mediana_colunas_ignoradas = {
@@ -234,7 +236,7 @@ entrada_modelo = {
     "OverTime": widget_horas_extras,
     "PercentSalaryHike": widget_aumento_salarial,
     "RelationshipSatisfaction": widget_colegas,
-    "StockOptionLevel": widget_opcao_acoes,
+    "StockOptionLevel": widget_envolvimento_trabalho,
     "TotalWorkingYears": widget_anos_trabalhados,
     "TrainingTimesLastYear": widget_treinamentos_ultimo_ano,
     "WorkLifeBalance": widget_balanco_vida_trabalho,
@@ -250,4 +252,4 @@ df_entrada_modelo = pd.DataFrame([entrada_modelo])
 botao_previsao = st.button("Prever atrito")
 
 if botao_previsao:
-    pass
+    previsao = modelo.predict(df_entrada_modelo)[0]
