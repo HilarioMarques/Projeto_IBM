@@ -134,7 +134,7 @@ with st.container(border=True):
 with st.container(border=True):
     st.write("### Experiência profissional")
 
-    coluna_esquerda, coluna_direita, st.columns(2)
+    coluna_esquerda, coluna_direita = st.columns(2)
 
     with coluna_esquerda:
         
@@ -157,10 +157,12 @@ with st.container(border=True):
         )
 
         widget_anos_mesmo_gerente = st.slider(
-            "Anos cpm o mesmo gerente", **colunas_slider_min_max["YearsWithCurrManager"]
+            "Anos com o mesmo gerente", **colunas_slider_min_max["YearsWithCurrManager"]
         )
 
-
+        widget_anos_ultima_promocao = st.slider(
+            "Anos desde a ultima promocao", **colunas_slider_min_max["YearsSinceLastPromotion"]
+        )
     
 
 with st.container(border=True):
