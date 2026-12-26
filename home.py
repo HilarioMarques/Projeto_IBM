@@ -70,9 +70,14 @@ colunas_slider = [
 
 colunas_slider_min_max = {
     coluna: {"min_value": df[coluna].min(), "max_value": df[coluna].max()}
+    for coluna in colunas_slider
 }
 
-
+colunas_ignoradas = (
+    "HourlyRate",
+    "MonthlyRate",
+    "PerformanceRating",
+)
 
 
 
