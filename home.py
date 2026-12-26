@@ -55,11 +55,22 @@ opcao_acoes = sorted(df["StockOptionLevel"].unique())
 envolvimento_trabalho = sorted(df["JobInvolvement"].unique())
 
 
-colunas_slider = {
-    
+colunas_slider = [
+    "DistanceFromHome",
+    "MonthlyIncome",
+    "NumCompaniesWorked",
+    "PercentSalaryHike",
+    "TotalWorkingYears",
+    "TrainingTimesLastYear",
+    "YearsAtCompany",
+    "YearsInCurrentRole",
+    "YearsSinceLastPromotion",
+    "YearsWithCurrManager"
+]
+
+colunas_slider_min_max = {
+    coluna: {"min_value": df[coluna].min(), "max_value": df[coluna].max()}
 }
-
-
 
 
 
