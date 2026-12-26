@@ -207,9 +207,16 @@ with st.container(border=True):
     widget_treinamentos_ultimo_ano = st.slider(
         "Treinamentos no ultimo ano", **colunas_slider_min_max["TrainingTimesLastYear"]
     )
-        
+
+
+entrada_modelo = {
+    "Age": mediana_colunas_ignoradas[]
+}
+
+df_entrada_modelo = pd.DataFrame([entrada_modelo])
 
 
 botao_previsao = st.button("Prever atrito")
+
 if botao_previsao:
     pass
