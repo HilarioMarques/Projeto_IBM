@@ -138,6 +138,30 @@ with st.container(border=True):
 
     with coluna_esquerda:
         
+        widget_empresas_trabalhadas = st.slider(
+            "Empresas Trabalhadas", **colunas_slider_min_max["NumCompaniesWorked"]
+        )
+
+        widget_anos_trabalhados = st.slider(
+            "Anos Trabalhados", **colunas_slider_min_max["TotalWorkingYears"]
+        )
+
+        widget_anos_empresa = st.slider(
+            "Anos na Empresa", **colunas_slider_min_max["YearsAtCompany"]
+        )
+
+    with coluna_direita:
+        
+        widget_anos_cargo_atual = st.slider(
+            "Anos no cargo atual", **colunas_slider_min_max["YearsInCurrentRole"]
+        )
+
+        widget_anos_mesmo_gerente = st.slider(
+            "Anos cpm o mesmo gerente", **colunas_slider_min_max["YearsWithCurrManager"]
+        )
+
+
+    
 
 with st.container(border=True):
     st.write("### Incentivos métricas")
