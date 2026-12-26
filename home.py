@@ -106,6 +106,8 @@ with st.container(border=True):
 with st.container(border=True):
     st.write("### Rotina na empresa")
 
+    coluna_esquerda, coluna
+
     widget_departamento = st.selectbox(
         "Departamento", departamentos
     )
@@ -115,9 +117,14 @@ with st.container(border=True):
     )
 
     widget_cargo = st.selectbox(
-        "Cargo", sorted(df[df["Department"] == widget_departamento]["JobRole"])
+        "Cargo", sorted(df[df["Department"] == widget_departamento]["JobRole"].unique())
     )
 
+    widget_horas_extras = st.radio("Horas Extras", hora_extra)
+
+    widget_salario_mensal = st.slider(
+        "Salário Mensal", **colunas_slider_min_max["MonthlyIncome"]
+    )
 
 
 with st.container(border=True):
