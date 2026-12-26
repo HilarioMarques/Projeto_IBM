@@ -91,6 +91,10 @@ with st.container(border=True):
 
     widget_genero = st.radio("Gênero", generos)
 
+    widget_nivel_educacional = st.selectbox(
+        
+    )
+
     widget_distancia_casa = st.slider(
         "Distância de casa", **colunas_slider_min_max["DistanceFromHome"]
     )
