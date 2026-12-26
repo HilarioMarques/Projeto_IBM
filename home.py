@@ -253,3 +253,6 @@ botao_previsao = st.button("Prever atrito")
 
 if botao_previsao:
     previsao = modelo.predict(df_entrada_modelo)[0]
+    probabilidade_atrito = modelo.predict_proba(df_entrada_modelo)[0][1]
+
+    cor = ":red" if previsao == 1 else ":gree"
