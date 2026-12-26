@@ -79,7 +79,9 @@ colunas_ignoradas = (
     "PerformanceRating",
 )
 
-
+mediana_colunas_ignoradas = {
+    coluna: df[coluna].median() for coluna in colunas_ignoradas
+}
 
 
 st.title("Previsão de atrito")
@@ -87,7 +89,12 @@ st.title("Previsão de atrito")
 with st.container(border=True):
     st.write("### Informações pessoais")
 
-    #a fazer
+    widget_genero = st.radio("Gênero", generos)
+
+    widget_distancia_casa = st.slider(
+        "Distância de casa", **colunas_slider_min_max["DistanceFromHome"]
+    )
+
 
 with st.container(border=True):
     st.write("### Rotina na empresa")
