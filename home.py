@@ -256,3 +256,12 @@ if botao_previsao:
     probabilidade_atrito = modelo.predict_proba(df_entrada_modelo)[0][1]
 
     cor = ":red" if previsao == 1 else ":gree"
+
+    texto_probabilidade = (
+        f"### Probabilidade de atrito: {cor}[{probabilidade_atrito:.2f}]"
+    )
+
+    texto_atrito = f"### Atrito: {cor}[{"sim" if previsao == 1 else "Não"}]"
+
+    st.markdown(texto_atrito)
+    st.markdown(texto_probabilidade)
