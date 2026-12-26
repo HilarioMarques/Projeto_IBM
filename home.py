@@ -182,6 +182,10 @@ with st.container(border=True):
             format_func=lambda numero: niveis_vida_trabalho_texto[numero]
         )
 
+        widget_envolvimento_trabalho = st.selectbox(
+            "Envolvimento no trabalho", envolvimento_trabalho
+        )
+
     with coluna_direita:
 
         widget_satisfacao_ambiente = st.selectbox(
@@ -193,6 +197,17 @@ with st.container(border=True):
             "Balanço vida trabalho", niveis_vida_trabalho_texto,
             format_func=lambda numero: niveis_vida_trabalho_texto[numero]
         )
+
+        widget_envolvimento_trabalho = st.radio("Opção de ações", opcao_acoes)
+
+    widget_aumento_salarial = st.slider(
+        "Aumento salarial (%)", **colunas_slider_min_max["PercentSalaryHike"]
+    )
+
+    widget_treinamentos_ultimo_ano = st.slider(
+        "Treinamentos no ultimo ano", **colunas_slider_min_max["TrainingTimesLastYear"]
+    )
+        
 
 
 botao_previsao = st.button("Prever atrito")
